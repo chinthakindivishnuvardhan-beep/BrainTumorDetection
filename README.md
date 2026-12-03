@@ -1,14 +1,14 @@
-Brain Tumor Detection Using MRI Images
+#Brain Tumor Detection Using MRI Images
 
 A Machine Learning and Deep Learning-based project for classifying brain MRI images to identify the presence of brain tumors.
 
-About the Project
+##About the Project
 
 Brain tumor detection using MRI images is an image classification task that helps identify whether a brain MRI scan indicates a tumor.
 
 This project explores image classification using Convolutional Neural Networks (CNN) and transfer learning techniques to classify MRI images into two categories: Tumor and No Tumor.
 
-Objectives
+##Objectives
 
 - Classify brain MRI images into tumor and no-tumor categories.
 - Understand image preprocessing and classification techniques.
@@ -16,7 +16,7 @@ Objectives
 - Explore transfer learning using EfficientNetB0.
 - Evaluate model performance using classification metrics.
 
-Dataset
+##Dataset
 
 The project uses a Brain MRI image dataset containing two categories:
 
@@ -24,7 +24,7 @@ Category| Description
 Yes| MRI images showing brain tumors
 No| MRI images without brain tumors
 
-Dataset Structure
+##Dataset Structure
 
 brain_tumor_dataset/
 │
@@ -44,7 +44,7 @@ The dataset is organized into two folders based on the presence or absence of tu
 
 Note: The dataset is not included in this repository. Download it from the source above and place it in the appropriate directory before running the notebook.
 
-Technologies Used
+##Technologies Used
 
 - Python
 - TensorFlow
@@ -55,7 +55,7 @@ Technologies Used
 - Google Colab
 - Jupyter Notebook
 
-Project Workflow
+##Project Workflow
 
 1. Dataset collection and exploration
 2. Image preprocessing
@@ -65,7 +65,7 @@ Project Workflow
 6. Model training and evaluation
 7. Performance visualization
 
-Repository Structure
+##Repository Structure
 
 Brain-Tumor-Detection-ML/
 │
@@ -82,14 +82,14 @@ Brain-Tumor-Detection-ML/
 ├── requirements.txt
 └── .gitignore
 
-Future Improvements
+##Future Improvements
 
 - Improve classification performance.
 - Experiment with additional machine learning and deep learning architectures.
 - Add more MRI images for better model evaluation.
 - Explore explainable AI techniques for model interpretability.
 
-Disclaimer
+##Disclaimer
 
 This project is developed for educational and academic purposes only. It is not intended to replace professional medical diagnosis or clinical decision-making.
 
