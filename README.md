@@ -82,41 +82,6 @@ Brain-Tumor-Detection-ML/
 ├── requirements.txt
 └── .gitignore
 
-Installation
-
-Clone the repository:
-
-git clone https://github.com/chinthakindivishnuvardhan-beep/Brain-Tumor-Detection-ML.git
-
-Navigate to the project directory:
-
-cd Brain-Tumor-Detection-ML
-
-Install the required libraries:
-
-pip install -r requirements.txt
-
-Running the Project
-
-1. Download the dataset from the Kaggle link provided above.
-2. Extract the dataset into the appropriate directory.
-3. Open the notebook using Google Colab or Jupyter Notebook.
-4. Update the dataset path if required.
-5. Run the notebook cells sequentially.
-6. Train and evaluate the classification models.
-
-Results
-
-Model performance and evaluation results will be documented here after running the notebook.
-
-Evaluation may include:
-
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- Confusion Matrix
-
 Future Improvements
 
 - Improve classification performance.
